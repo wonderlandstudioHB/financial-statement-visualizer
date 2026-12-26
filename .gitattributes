@@ -1,0 +1,69 @@
+
+# ==================================================
+# FinViz - Financial Statement Visualizer
+# Git Attributes Configuration
+# ==================================================
+
+# Default text file normalization
+* text=auto eol=lf
+
+# --------------------------------------------------
+# Source Code
+# --------------------------------------------------
+
+*.py text eol=lf
+*.pyi text eol=lf
+
+*.js text eol=lf
+*.jsx text eol=lf
+*.ts text eol=lf
+*.tsx text eol=lf
+
+*.html text eol=lf
+*.css text eol=lf
+*.scss text eol=lf
+
+# --------------------------------------------------
+# Documentation and Configuration
+# --------------------------------------------------
+
+*.md text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.toml text eol=lf
+*.csv text eol=lf
+
+# --------------------------------------------------
+# Scripts
+# --------------------------------------------------
+
+*.sh text eol=lf
+*.ps1 text eol=lf
+*.psm1 text eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# --------------------------------------------------
+# Binary Files
+# --------------------------------------------------
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.webp binary
+*.pdf binary
+*.zip binary
+*.gz binary
+*.xlsx binary
+*.docx binary
+*.pptx binary
+*.woff binary
+*.woff2 binary
+
+# ==================================================
+# End of File
+# ==================================================
