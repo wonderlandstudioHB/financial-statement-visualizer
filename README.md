@@ -6,6 +6,7 @@
 ![Backend](https://img.shields.io/badge/backend-FastAPI-green)
 ![Frontend](https://img.shields.io/badge/frontend-React-blue)
 ![Development](https://img.shields.io/badge/development-AI--Assisted-purple)
+![License](https://img.shields.io/badge/license-MIT-green)
 
 A web-based financial statement visualization platform
 designed to make corporate financial information more
@@ -380,10 +381,13 @@ guidelines.
 
 ## 16. License
 
-The project license will be finalized
-during the project foundation phase.
+## 16. License
 
-MIT License is currently proposed.
+This project is licensed under the MIT License.
+
+See the [LICENSE](LICENSE) file for details.
+
+Copyright (c) 2026 HB Lee.
 
 ## 17. Disclaimer
 
