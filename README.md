@@ -313,8 +313,8 @@ development tasks.
 
 - [X] Project Charter
 - [X] README
-- [ ] Repository configuration
-- [ ] GitHub repository setup
+- [X] Repository configuration
+- [X] GitHub repository setup
 
 ### Phase 2 — Requirements Engineering
 
