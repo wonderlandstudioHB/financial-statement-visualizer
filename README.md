@@ -215,12 +215,12 @@ the API Specification document.
 | Document | Description |
 |---|---|
 | [Project Charter](docs/01-project-charter.md) | Project objectives, scope, and success criteria |
+| [Business Requirements](docs/02-business-requirements.md) | Business requirements, rules, and priorities |
 
 ### Planned Documents
 
 | Document | Status |
 |---|---|
-| Business Requirements Document | Planned |
 | Software Requirements Specification | Planned |
 | System Architecture | Planned |
 | Data Model Specification | Planned |
@@ -318,7 +318,7 @@ development tasks.
 
 ### Phase 2 — Requirements Engineering
 
-- [ ] Business Requirements
+- [X] Business Requirements
 - [ ] Software Requirements
 - [ ] User Stories
 - [ ] Acceptance Criteria
