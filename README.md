@@ -217,6 +217,7 @@ the API Specification document.
 | [Project Charter](docs/01-project-charter.md) | Project objectives, scope, and success criteria |
 | [Business Requirements](docs/02-business-requirements.md) | Business requirements, rules, and priorities |
 | [Software Requirements](docs/03-software-requirements.md) | Functional and non-functional requirements, financial calculation rules |
+| [User Personas](docs/user-personas.md) | Target user profiles, goals, pain points, and usage scenarios |
 
 ### Planned Documents
 
@@ -320,6 +321,7 @@ development tasks.
 
 - [X] Business Requirements
 - [X] Software Requirements
+- [X] User Personas
 - [ ] User Stories
 - [ ] Acceptance Criteria
 
