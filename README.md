@@ -218,6 +218,7 @@ the API Specification document.
 | [Business Requirements](docs/02-business-requirements.md) | Business requirements, rules, and priorities |
 | [Software Requirements](docs/03-software-requirements.md) | Functional and non-functional requirements, financial calculation rules |
 | [User Personas](docs/user-personas.md) | Target user profiles, goals, pain points, and usage scenarios |
+| [User Stories](docs/user-stories.md) | Epics, user stories, and initial product backlog |
 
 ### Planned Documents
 
@@ -322,7 +323,7 @@ development tasks.
 - [X] Business Requirements
 - [X] Software Requirements
 - [X] User Personas
-- [ ] User Stories
+- [X] User Stories
 - [ ] Acceptance Criteria
 
 ### Phase 3 — Architecture and Design
